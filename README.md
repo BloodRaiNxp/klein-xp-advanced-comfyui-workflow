@@ -13,7 +13,7 @@ Closer look at the READ FIRST and QUICK TEST notes:
 🔗 𝗔𝗹𝘀𝗼 𝗮𝘃𝗮𝗶𝗹𝗮𝗯𝗹𝗲
 
 - Simple beginner workflow (core nodes only): [FLUX.2 Klein 9B workflow](https://github.com/BloodRaiNxp/flux2-klein-comfyui-workflow) ([Civitai](https://civitai.com/models/3072136))
-- 𝗞𝗹𝗲𝗶𝗻_𝘅𝗽 𝗙𝗶𝗻𝗶𝘀𝗵𝗲𝗿 — finish a picture you already have, including ones made with other models or tools. [klein-xp-finisher-comfyui-workflow](https://github.com/BloodRaiNxp/klein-xp-finisher-comfyui-workflow) (Civitai page forthcoming)
+- 𝗞𝗹𝗲𝗶𝗻_𝘅𝗽 𝗙𝗶𝗻𝗶𝘀𝗵𝗲𝗿 — finish a picture you already have, including ones made with other models or tools. [klein-xp-finisher-comfyui-workflow](https://github.com/BloodRaiNxp/klein-xp-finisher-comfyui-workflow) ([Civitai](https://civitai.com/models/3076687))
 
 ## 📦 What's inside
 
