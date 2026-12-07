@@ -1,4 +1,4 @@
-# 🖤 FLUX.2 Klein 9B: Klein_xp Advanced (all-in-one)
+# 🖤 Klein_xp Advanced | FLUX.2 Klein 9B
 
 The essentials, easy to navigate, few custom nodes. A ComfyUI workflow for FLUX.2 Klein 9B with text to image, reference edit, hires fix, inpaint, and a 2x detail upscale with a before/after slider, in one graph.
 
